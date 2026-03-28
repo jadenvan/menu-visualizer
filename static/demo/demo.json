@@ -1,0 +1,101 @@
+{
+  "menu_image": "/static/demo/menu.jpg",
+  "dishes": [
+    {
+      "name": "Garlic Bread",
+      "category": "appetizer",
+      "price": "$5",
+      "dietary": [],
+      "description": "Slices of toasted bread, golden brown, often with green herbs.",
+      "image_url": "/static/demo/garlic-bread.png"
+    },
+    {
+      "name": "Bruschetta",
+      "category": "appetizer",
+      "price": "$7",
+      "dietary": ["vegan"],
+      "description": "Toasted bread topped with diced tomatoes, basil, olive oil.",
+      "image_url": "/static/demo/bruschetta.png"
+    },
+    {
+      "name": "Stuffed Mushrooms",
+      "category": "appetizer",
+      "price": "$8",
+      "dietary": ["vegetarian"],
+      "description": "Baked mushroom caps filled with savory mixture, often browned.",
+      "image_url": "/static/demo/stuffed-mushrooms.png"
+    },
+    {
+      "name": "Caesar Salad",
+      "category": "appetizer",
+      "price": "$9",
+      "dietary": [],
+      "description": "Crisp romaine, croutons, parmesan, creamy dressing, often with lemon.",
+      "image_url": "/static/demo/caesar-salad.png"
+    },
+    {
+      "name": "Greek Salad",
+      "category": "appetizer",
+      "price": "$10",
+      "dietary": ["vegetarian", "gluten-free"],
+      "description": "Mixed greens, tomatoes, cucumbers, olives, feta, vinaigrette.",
+      "image_url": "/static/demo/greek-salad.png"
+    },
+    {
+      "name": "Caprese Salad",
+      "category": "appetizer",
+      "price": "$9",
+      "dietary": ["vegetarian", "gluten-free"],
+      "description": "Slices of mozzarella, tomatoes, basil, drizzled with balsamic.",
+      "image_url": "/static/demo/caprese-salad.png"
+    },
+    {
+      "name": "Grilled Salmon",
+      "category": "main",
+      "price": "$18",
+      "dietary": ["gluten-free"],
+      "description": "Flaky salmon fillet, grill marks, often with green garnish.",
+      "image_url": "/static/demo/grilled-salmon.png"
+    },
+    {
+      "name": "Spaghetti Carbonara",
+      "category": "main",
+      "price": "$15",
+      "dietary": [],
+      "description": "Long pasta, creamy egg and cheese sauce, cured pork.",
+      "image_url": "/static/demo/spaghetti-carbonara.png"
+    },
+    {
+      "name": "Chicken Parmesan",
+      "category": "main",
+      "price": "$17",
+      "dietary": [],
+      "description": "Breaded chicken, marinara, melted mozzarella, often with pasta.",
+      "image_url": "/static/demo/chicken-parmesan.png"
+    },
+    {
+      "name": "Chocolate Lava Cake",
+      "category": "dessert",
+      "price": "$7",
+      "dietary": ["vegetarian"],
+      "description": "Warm chocolate cake, molten center, often with ice cream.",
+      "image_url": "/static/demo/chocolate-lava-cake.png"
+    },
+    {
+      "name": "Tiramisu",
+      "category": "dessert",
+      "price": "$6",
+      "dietary": ["vegetarian"],
+      "description": "Layered coffee-soaked ladyfingers, mascarpone, cocoa powder dusting.",
+      "image_url": "/static/demo/tiramisu.png"
+    },
+    {
+      "name": "Cheesecake",
+      "category": "dessert",
+      "price": "$6",
+      "dietary": ["vegetarian"],
+      "description": "Creamy baked cheese filling on crust, often with fruit topping.",
+      "image_url": "/static/demo/cheesecake.png"
+    }
+  ]
+}

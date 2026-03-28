@@ -1,0 +1,10 @@
+.env
+google-credentials.json
+uploads/
+generated/
+__pycache__/
+venv/
+*.pyc
+*.ctl
+.DS_Store
+.claude/

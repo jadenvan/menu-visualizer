@@ -1,0 +1,17 @@
+services:
+  - type: web
+    name: menu-visualizer
+    runtime: python
+    buildCommand: pip install -r requirements.txt
+    startCommand: gunicorn app:app --bind 0.0.0.0:$PORT --worker-class=gthread --threads=4
+    envVars:
+      - key: GEMINI_API_KEY
+        sync: false
+      - key: PEXELS_API_KEY
+        sync: false
+      - key: UNSPLASH_ACCESS_KEY
+        sync: false
+      - key: MOCK_MODE
+        value: "false"
+      - key: PYTHON_VERSION
+        value: "3.11.0"
